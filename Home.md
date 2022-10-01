@@ -19,6 +19,8 @@ Washable: The main problem with most cat backpacks is that people want the entir
 RESOURCES:
 
 https://backpackfocus.com/best-cat-backpack/
+
 https://yourcatbackpack.com/blogs/cat-backpack-tips-and-advice/best-cat-backpacks
+
 https://allaboutcats.com/best-cat-backpacks
 
